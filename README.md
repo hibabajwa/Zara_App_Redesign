@@ -1,4 +1,3 @@
-```markdown
 # Zara App Redesign – UX/UI Case Study
 
 ## Overview
@@ -67,6 +66,3 @@ The existing Zara interface has a stylish and minimal design, but users may face
 - Search and Filter Screen
 - Cart Screen
 - Checkout Flow
-
-
-```
